@@ -1,0 +1,15 @@
+# env
+.env
+.venv/
+venv/
+
+# python
+__pycache__/
+*.pyc
+
+# ide
+.vs/
+.idea/
+
+# logs
+*.log
